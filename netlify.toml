@@ -1,0 +1,14 @@
+# Netlify configuration for "An Inheritance in Motion".
+# Static site: no build step; publish the repository root as-is.
+
+[build]
+  publish = "."
+  command = ""
+
+# The essay lives in a single HTML file that is not named index.html.
+# Serve it at the site root ("/") without changing its filename or contents.
+# Status 200 = rewrite (the URL stays "/"), not a visible redirect.
+[[redirects]]
+  from = "/"
+  to = "/An_Inheritance_in_Motion_v2.html"
+  status = 200
